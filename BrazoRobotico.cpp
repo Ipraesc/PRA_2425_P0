@@ -1,7 +1,7 @@
 #include <iostream>
-#include "BrazoRoborico.h"
+#include "BrazoRobotico.h"
 
-BrazoRoborico::BrazoRoborico(double x_, double y_, double z_, bool sujeto_){
+BrazoRobotico::BrazoRobotico(double x_, double y_, double z_, bool sujeto_){
   
   x = x_;
   y = y_;
@@ -10,14 +10,14 @@ BrazoRoborico::BrazoRoborico(double x_, double y_, double z_, bool sujeto_){
 
 }
 
-double BrazoRoborico::getX(){ return x; }
-double BrazoRoborico::getY(){ return y; }
-double BrazoRoborico::getZ(){ return z; }
-bool BrazoRoborico::getSujeto(){ return sujeto; }
+double BrazoRobotico::getX(){ return x; }
+double BrazoRobotico::getY(){ return y; }
+double BrazoRobotico::getZ(){ return z; }
+bool BrazoRobotico::getSujeto(){ return sujeto; }
 
-void BrazoRoborico::coger(){ sujeto = true; }
-void BrazoRoborico::soltar(){ sujeto = false; }
-void BrazoRoborico::mover(double newX, double newY, double newZ){
+void BrazoRobotico::coger(){ sujeto = true; }
+void BrazoRobotico::soltar(){ sujeto = false; }
+void BrazoRobotico::mover(double newX, double newY, double newZ){
 
   x = newX;
   y = newY;
